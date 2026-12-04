@@ -15,5 +15,6 @@ build/
 *.swo
 *~
 *.tmp
+*/input.txt
 
 .vscode
